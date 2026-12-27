@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talky : tous vos messages au même endroit</title>
+  <meta name="description" content="WhatsApp, Instagram, Messenger, Telegram et e-mails de toutes vos sociétés dans une seule messagerie, avec une réponse déjà écrite pour chaque message.">
+  <meta name="theme-color" content="#4f3bff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-ms" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3.5c-4.9 0-8.5 3.5-8.5 8 0 2.4 1 4.4 2.7 5.8V21l3-1.7c.9.3 1.8.4 2.8.4 4.9 0 8.5-3.5 8.5-8s-3.6-8.2-8.5-8.2z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7.5 13.5l3-3 2.5 2 3.5-3"/></symbol>
+    <symbol id="i-em" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3.5 7l8.5 6 8.5-6"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 11.2L20 4.5l-3 15-5.2-4.3-2.8 2.8v-4.2L17 7.8 7.6 13.5z"/></symbol>
+    <symbol id="mark" viewBox="0 0 64 64"><path d="M35 8H41A15 15 0 0 1 56 23V29A15 15 0 0 1 41 44H24A4 4 0 0 1 20 40V23A15 15 0 0 1 35 8Z" fill="#ffc93c"/><path d="M29 14H35A15 15 0 0 1 50 29V35A15 15 0 0 1 35 50H18A4 4 0 0 1 14 46V29A15 15 0 0 1 29 14Z" fill="#ff4f8b"/><path d="M23 20H29A15 15 0 0 1 44 35V41A15 15 0 0 1 29 56H12A4 4 0 0 1 8 52V35A15 15 0 0 1 23 20Z" fill="var(--mark-front)"/><circle cx="17" cy="38" r="3" fill="var(--mark-dots)"/><circle cx="26" cy="38" r="3" fill="var(--mark-dots)"/><circle cx="35" cy="38" r="3" fill="var(--mark-dots)"/></symbol>
+  </svg>
+
+  <div class="hero-band">
+    <header class="wrap top">
+      <a class="wordmark" href="/"><svg aria-hidden="true"><use href="#mark"/></svg>talky</a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#outils">Fonctionnalités</a>
+        <a href="#logiciels">Pour les logiciels</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#questions">Questions</a>
+      </nav>
+      <a class="btn btn-ghost" href="https://app.talky.solutions/login">Se connecter</a>
+    </header>
+
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <h1>Tous vos messages au même endroit.</h1>
+        <p class="lede">WhatsApp, Instagram, Messenger, Telegram et e-mails de toutes vos sociétés dans une seule messagerie. Chaque message arrive avec une réponse déjà écrite.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="https://app.talky.solutions/signup">Essayer 7 jours gratuitement</a>
+          <a class="link-light" href="#demo">Voir comment ça marche</a>
+        </div>
+      </div>
+
+      <!-- La scène 3D : les conversations de plusieurs canaux s'empilent, la réponse proposée vient devant. -->
+      <div class="scene" role="img" aria-label="Aperçu de Talky : trois conversations venues de WhatsApp, d'un e-mail et d'Instagram, empilées, et une réponse proposée prête à envoyer.">
+        <div class="tilt">
+          <div class="stack">
+            <span class="orb" style="--z:-160px;--x:80%;--y:-8%;--c:#25d366;--i:4"><svg><use href="#i-wa"/></svg></span>
+            <span class="orb" style="--z:-90px;--x:-4%;--y:80%;--c:#ff4f8b;--i:5"><svg><use href="#i-ig"/></svg></span>
+            <span class="orb" style="--z:-60px;--x:84%;--y:50%;--c:#19b3f0;--i:6"><svg><use href="#i-ms"/></svg></span>
+
+            <div class="card" style="--z:-120px;--x:-2%;--y:0%;--i:0;--c:var(--s1)">
+              <svg><use href="#i-ig"/></svg><b>sarah.padel</b><time>hier</time>
+              <p>Il reste des places pour samedi ?</p>
+            </div>
+            <div class="card" style="--z:-40px;--x:9%;--y:21%;--i:1;--c:var(--s2)">
+              <svg><use href="#i-em"/></svg><b>Marc Dubois</b><time>08:15</time>
+              <p>Devis pour trois vans en septembre</p>
+            </div>
+            <div class="card card-on" style="--z:40px;--x:2%;--y:42%;--i:2;--c:var(--s0)">
+              <svg><use href="#i-wa"/></svg><b>Julie Martin</b><time>09:42</time>
+              <p>Le van est-il libre du 12 au 19 août ?</p>
+            </div>
+            <div class="draft" style="--z:130px;--x:16%;--y:66%;--i:3">
+              <small>Réponse proposée</small>
+              <p data-type>Bonjour Julie, oui, le van est libre du 12 au 19 août. Je vous envoie la réservation ?</p>
+              <div class="draft-actions"><span>Envoyer</span><span>Modifier</span><span>Ignorer</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section class="wrap channels-band" aria-label="Canaux pris en charge">
+      <ul class="channels">
+        <li style="--c:#1faa55"><svg><use href="#i-wa"/></svg>WhatsApp Business</li>
+        <li style="--c:#e8357a"><svg><use href="#i-ig"/></svg>Instagram</li>
+        <li style="--c:#1293c9"><svg><use href="#i-ms"/></svg>Messenger</li>
+        <li style="--c:#229ed9"><svg><use href="#i-tg"/></svg>Telegram</li>
+        <li style="--c:#4f3bff"><svg><use href="#i-em"/></svg>E-mail</li>
+      </ul>
+      <p>Gmail, Outlook, Hostinger ou n'importe quelle boîte e-mail professionnelle.</p>
+    </section>
+
+    <!-- Le moment fort : quatre applications flottent en profondeur, leurs messages se rangent dans une seule liste au fil du défilement. -->
+    <section class="converge" id="demo" aria-labelledby="converge-title">
+      <div class="converge-pin">
+        <div class="wrap converge-copy">
+          <h2 id="converge-title" class="big">Quatre applications ouvertes toute la journée.<span> Une seule liste.</span></h2>
+          <p>Les messages de WhatsApp, d'Instagram, de Messenger et de vos boîtes e-mail se rangent du plus récent au plus ancien. Chacun porte la couleur de sa société.</p>
+        </div>
+        <div class="stage" role="img" aria-label="Douze messages venus de WhatsApp, d'Instagram, de Messenger et de l'e-mail, répartis dans quatre applications, se rangent dans une seule liste de Talky, colorée par société.">
+          <div class="space" aria-hidden="true">
+            <div class="panel" data-lane="0" style="--c:#1faa55"><svg><use href="#i-wa"/></svg>WhatsApp</div>
+            <div class="panel" data-lane="1" style="--c:#e8357a"><svg><use href="#i-ig"/></svg>Instagram</div>
+            <div class="panel" data-lane="2" style="--c:#1293c9"><svg><use href="#i-ms"/></svg>Messenger</div>
+            <div class="panel" data-lane="3" style="--c:#4f3bff"><svg><use href="#i-em"/></svg>E-mail</div>
+            <div class="phone"><span class="phone-title"><svg><use href="#mark"/></svg>Messages</span></div>
+
+            <div class="msg" data-lane="0" data-order="0" style="--c:var(--s0)"><svg><use href="#i-wa"/></svg><b>Julie Martin</b><time>09:42</time><p>Le van est-il libre du 12 au 19 août ?</p></div>
+            <div class="msg" data-lane="1" data-order="1" style="--c:var(--s1)"><svg><use href="#i-ig"/></svg><b>sarah.padel</b><time>09:31</time><p>Il reste des places samedi ?</p></div>
+            <div class="msg" data-lane="3" data-order="2" style="--c:var(--s0)"><svg><use href="#i-em"/></svg><b>Marc Dubois</b><time>09:15</time><p>Devis pour trois vans en septembre</p></div>
+            <div class="msg" data-lane="2" data-order="3" style="--c:var(--s2)"><svg><use href="#i-ms"/></svg><b>Karim B.</b><time>08:58</time><p>Vous avez le pneu en 205/55 ?</p></div>
+            <div class="msg" data-lane="0" data-order="4" style="--c:var(--s2)"><svg><use href="#i-wa"/></svg><b>Lucie Renard</b><time>08:40</time><p>Ma voiture est prête ?</p></div>
+            <div class="msg" data-lane="1" data-order="5" style="--c:var(--s0)"><svg><use href="#i-ig"/></svg><b>lea.roadtrip</b><time>08:12</time><p>Vous livrez le van à Namur ?</p></div>
+            <div class="msg" data-lane="2" data-order="6" style="--c:var(--s1)"><svg><use href="#i-ms"/></svg><b>Nadia K.</b><time>07:55</time><p>Vous êtes ouverts dimanche ?</p></div>
+            <div class="msg" data-lane="3" data-order="7" style="--c:var(--s2)"><svg><use href="#i-em"/></svg><b>Assurance auto</b><time>hier</time><p>Votre dossier sinistre 4471</p></div>
+            <div class="msg" data-lane="0" data-order="8" style="--c:var(--s1)"><svg><use href="#i-wa"/></svg><b>Tom Lambert</b><time>hier</time><p>Je peux réserver le terrain 3 ?</p></div>
+            <div class="msg" data-lane="1" data-order="9" style="--c:var(--s1)"><svg><use href="#i-ig"/></svg><b>padel.liege</b><time>hier</time><p>Le tournoi, c'est combien ?</p></div>
+            <div class="msg" data-lane="2" data-order="10" style="--c:var(--s0)"><svg><use href="#i-ms"/></svg><b>Hugo D.</b><time>lun.</time><p>Quelle caution pour le van ?</p></div>
+            <div class="msg" data-lane="3" data-order="11" style="--c:var(--s3)"><svg><use href="#i-em"/></svg><b>Votre comptable</b><time>lun.</time><p>TVA du trimestre</p></div>
+          </div>
+        </div>
+        <ul class="wrap legend" aria-label="Couleurs des sociétés dans l'exemple">
+          <li style="--c:var(--s0)">Location de vans</li>
+          <li style="--c:var(--s1)">Club de padel</li>
+          <li style="--c:var(--s2)">Garage</li>
+          <li style="--c:var(--s3)">Holding</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap draft-section" aria-labelledby="draft-title">
+      <div class="draft-copy">
+        <h2 id="draft-title" class="big">Une réponse déjà écrite, dans votre ton.</h2>
+        <p>Pour chaque message reçu, Talky lit la conversation et prépare un brouillon. Vous l'envoyez tel quel, vous le modifiez ou vous répondez vous-même.</p>
+        <dl class="facts">
+          <div><dt>Il connaît chaque société</dt><dd>Vous écrivez une fois vos consignes : tarifs, horaires, adresse, ce qu'il ne faut jamais promettre.</dd></div>
+          <div><dt>Il regarde votre agenda</dt><dd>Quand un client cherche un rendez-vous, le brouillon propose vos créneaux libres.</dd></div>
+          <div><dt>Rien ne part sans vous</dt><dd>Seule la réponse hors horaires part toute seule, et seulement si vous l'avez activée.</dd></div>
+        </dl>
+      </div>
+      <div class="chat" aria-label="Exemple de conversation avec une réponse proposée">
+        <p class="bubble in">Bonjour, je voudrais faire réviser ma Clio cette semaine. Vous avez un moment ?</p>
+        <p class="bubble in">Plutôt en fin de journée si possible.</p>
+        <div class="bubble out draft-bubble">
+          <small>Réponse proposée</small>
+          <p>Bonjour, bien sûr. Je peux vous prendre jeudi à 17:00 ou vendredi à 16:30. Lequel vous arrange ?</p>
+          <div class="draft-actions"><span>Envoyer</span><span>Modifier</span><span>Ignorer</span></div>
+        </div>
+        <p class="slot-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2"/></svg>Créneaux pris dans votre agenda Google, iPhone ou Outlook</p>
+      </div>
+    </section>
+
+    <section class="tools" id="outils" aria-labelledby="tools-title">
+      <div class="wrap">
+        <h2 id="tools-title" class="big">Les outils d'un vrai service client.</h2>
+        <p class="section-lede">Pensés pour un patron qui répond depuis son téléphone, entre deux rendez-vous.</p>
+
+        <div class="tool-groups">
+          <article class="tool-group">
+            <div class="vignette v-receive" aria-hidden="true">
+              <span class="file">devis_avril.pdf<small>Aperçu</small></span>
+              <span class="voice"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b>0:14</b></span>
+              <span class="transcript">« Je passe vers 17 h pour récupérer la voiture. »</span>
+            </div>
+            <h3>Recevoir</h3>
+            <ul>
+              <li><b>Pièces jointes en aperçu.</b> Photos, PDF, vidéos et documents s'ouvrent sans quitter la conversation.</li>
+              <li><b>Messages vocaux transcrits.</b> Lisez un vocal quand vous ne pouvez pas l'écouter.</li>
+              <li><b>Recherche.</b> Un nom, un mot, une étiquette ou une note, dans tous les canaux à la fois.</li>
+            </ul>
+          </article>
+
+          <article class="tool-group">
+            <div class="vignette v-reply" aria-hidden="true">
+              <span class="sched"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2"/></svg>Envoi demain à 08:00</span>
+              <span class="saved">Adresse</span><span class="saved">Tarifs</span><span class="saved">Horaires</span>
+            </div>
+            <h3>Répondre</h3>
+            <ul>
+              <li><b>Envoi programmé.</b> Écrivez le soir, le message part à 8 h.</li>
+              <li><b>Photos et PDF depuis l'iPhone.</b> Un devis, un plan, une photo de la pièce, en deux touches.</li>
+              <li><b>Réponses enregistrées.</b> Tarifs, adresse, horaires : insérés d'un geste.</li>
+              <li><b>Relances automatiques.</b> Le message de relance part seulement si le client n'a pas répondu entre-temps.</li>
+              <li><b>Diffusions WhatsApp.</b> Une promotion ou un rappel envoyé à vos clients qui l'ont accepté, avec un modèle validé par Meta.</li>
+            </ul>
+          </article>
+
+          <article class="tool-group">
+            <div class="vignette v-organize" aria-hidden="true">
+              <span class="tag" style="--c:var(--s1)">VIP</span><span class="tag" style="--c:var(--s2)">Devis envoyé</span>
+              <span class="snooze"><svg viewBox="0 0 24 24"><path d="M5 18h14M7 18V11a5 5 0 0 1 10 0v7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Revient lundi à 09:00</span>
+              <span class="assign"><i>L</i>Attribuée à Léa</span>
+            </div>
+            <h3>S'organiser</h3>
+            <ul>
+              <li><b>À relancer.</b> Une conversation disparaît et revient à l'heure choisie.</li>
+              <li><b>Étiquettes et notes privées.</b> VIP, devis envoyé, à rappeler : visibles par vous et votre équipe, jamais par le client.</li>
+              <li><b>Archives.</b> La liste ne garde que ce qui attend une réponse.</li>
+            </ul>
+          </article>
+
+          <article class="tool-group">
+            <div class="vignette v-track" aria-hidden="true">
+              <span class="kpi"><b>12 min</b>délai moyen de réponse</span>
+              <span class="bars"><i style="--h:.9;--c:#1faa55"></i><i style="--h:.6;--c:#e8357a"></i><i style="--h:.35;--c:#1293c9"></i><i style="--h:.7;--c:#4f3bff"></i></span>
+            </div>
+            <h3>Suivre</h3>
+            <ul>
+              <li><b>Statistiques.</b> Délai moyen de réponse et volume par réseau, sur 7, 30 ou 90 jours.</li>
+              <li><b>Réponse hors horaires.</b> Réglée par société : jours, heures et texte.</li>
+              <li><b>Notifications sur l'iPhone.</b> Avec le nombre de messages non lus sur l'icône.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap duo" aria-label="Sociétés et équipe">
+      <div>
+        <p class="swatches" aria-hidden="true"><span style="--c:var(--s0)"></span><span style="--c:var(--s1)"></span><span style="--c:var(--s2)"></span><span style="--c:var(--s3)"></span></p>
+        <h2>Plusieurs sociétés, une seule messagerie</h2>
+        <p>Rangez vos comptes par société. Chacune a sa couleur, ses consignes de ton, ses horaires d'ouverture et sa réponse hors horaires. Affichez-les toutes, une seule, ou celles que vous choisissez.</p>
+      </div>
+      <div>
+        <p class="faces" aria-hidden="true"><span style="--c:var(--s0)">K</span><span style="--c:var(--s1)">L</span><span style="--c:var(--s2)">M</span></p>
+        <h2>Toute l'équipe sur la même boîte</h2>
+        <p>Invitez vos collègues par un lien. Attribuez une conversation à quelqu'un : lui seul reçoit la notification, et chacun retrouve les siennes dans « Mes conversations ».</p>
+      </div>
+    </section>
+
+    <section class="wrap phone-steps" aria-labelledby="iphone-title">
+      <h2 id="iphone-title">Sur votre iPhone en trente secondes</h2>
+      <ol>
+        <li>Ouvrez app.talky.solutions dans Safari.</li>
+        <li>Touchez Partager, puis « Sur l'écran d'accueil ».</li>
+        <li>Activez les notifications dans les réglages de Talky.</li>
+      </ol>
+    </section>
+
+    <section class="dev" id="logiciels" aria-labelledby="dev-title">
+      <div class="wrap dev-grid">
+        <div>
+          <h2 id="dev-title" class="big">Dans vos logiciels aussi.</h2>
+          <p>Vous éditez un logiciel métier ? Talky ajoute la messagerie à vos pages : vos clients connectent leur WhatsApp, leur Instagram ou leur Messenger en un clic et répondent sans quitter votre logiciel.</p>
+          <ol class="dev-steps">
+            <li><b>Une clé par logiciel.</b> Créée dans Talky, montrée une seule fois.</li>
+            <li><b>Un lien de connexion par client.</b> Il valide son compte chez Meta, vous êtes prévenu.</li>
+            <li><b>Les conversations dans vos pages.</b> Par l'API, ou avec la boîte de réception à intégrer telle quelle.</li>
+          </ol>
+          <p>Chaque notification envoyée à votre serveur reste visible dans un journal, avec un bouton pour la renvoyer. Facturation au compte connecté : 3 € HTVA par compte et par mois.</p>
+          <p><a class="btn btn-light" href="https://app.talky.solutions/developers">Créer une clé</a></p>
+        </div>
+<pre><code><span class="c"># Envoyer un message au nom d'un client</span>
+curl https://app.talky.solutions/api/v1/conversations/c_81f/messages \
+  -H <span class="s">"Authorization: Bearer tk_…"</span> \
+  -d <span class="s">'{"text": "Votre véhicule est prêt."}'</span>
+
+<span class="c"># Talky prévient votre serveur à chaque message reçu</span>
+POST https://votre-logiciel.be/talky
+Talky-Signature: t=…,v1=…
+{ "type": "message.received", … }</code></pre>
+      </div>
+    </section>
+
+    <section class="wrap ai" aria-labelledby="ai-title">
+      <div>
+        <h2 id="ai-title" class="big">Fonctionne avec votre IA.</h2>
+        <p>Donnez à Claude ou à ChatGPT un accès à Talky : demandez-lui « qui attend une réponse depuis hier ? » ou « réponds à Ana que la commande part lundi ». Vous créez l'accès dans les réglages et vous le coupez quand vous voulez.</p>
+      </div>
+      <ul class="ai-asks" aria-label="Exemples de demandes">
+        <li>Résume les messages non lus de ce matin.</li>
+        <li>Quels clients Instagram ont demandé un devis cette semaine ?</li>
+        <li>Réponds à Marc que la voiture est prête à 17 h.</li>
+      </ul>
+    </section>
+
+    <section class="wrap pricing" id="tarifs" aria-labelledby="price-title">
+      <h2 id="price-title" class="big">Tarifs</h2>
+      <p class="section-lede">7 jours d'essai, sans carte bancaire. Le prix dépend du nombre de comptes connectés : un numéro WhatsApp, une page Instagram ou une boîte e-mail comptent chacun pour un.</p>
+      <div class="price-grid">
+        <article><h3>Solo</h3><p class="price"><b>19 €</b> HTVA / mois</p><p>Jusqu'à 3 comptes connectés.</p></article>
+        <article class="featured"><h3>Pro</h3><p class="price"><b>49 €</b> HTVA / mois</p><p>Jusqu'à 10 comptes connectés.</p></article>
+        <article><h3>Business</h3><p class="price"><b>99 €</b> HTVA / mois</p><p>Jusqu'à 30 comptes connectés.</p></article>
+      </div>
+      <p class="price-note">Toutes les fonctions dans chaque formule, équipe comprise. Sans engagement : vous arrêtez quand vous voulez. Vous éditez un logiciel ? <a href="#logiciels">3 € HTVA par compte connecté</a>.</p>
+      <p><a class="btn" href="https://app.talky.solutions/signup">Commencer l'essai gratuit</a></p>
+    </section>
+
+    <section class="wrap trust" aria-labelledby="trust-title">
+      <h2 id="trust-title">Vos comptes restent les vôtres</h2>
+      <dl>
+        <div><dt>API officielles uniquement</dt><dd>Talky passe par les accès que Meta ouvre aux entreprises. Pas d'automatisation cachée qui ferait bloquer votre compte.</dd></div>
+        <div><dt>Hébergé en Europe</dt><dd>Les données et l'application sont hébergées à Francfort.</dd></div>
+        <div><dt>Accès chiffrés</dt><dd>Les accès à vos comptes et l'adresse de votre agenda sont chiffrés dans la base.</dd></div>
+        <div><dt>Vous gardez votre numéro</dt><dd>Les réponses partent de votre compte WhatsApp, Instagram, Messenger ou e-mail, comme si vous les écriviez depuis l'application.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap faq" id="questions" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="big">Questions fréquentes</h2>
+      <details>
+        <summary>Mes clients voient-ils que j'utilise Talky ?</summary>
+        <p>Non. Ils reçoivent la réponse sur WhatsApp, Instagram, Messenger ou par e-mail, depuis votre compte habituel.</p>
+      </details>
+      <details>
+        <summary>L'intelligence artificielle répond-elle à ma place ?</summary>
+        <p>Non. Elle prépare un brouillon, et c'est vous qui l'envoyez. La seule réponse automatique est celle hors horaires, que vous écrivez et activez vous-même pour chaque société.</p>
+      </details>
+      <details>
+        <summary>Faut-il changer de numéro WhatsApp ?</summary>
+        <p>Non. Vous connectez votre compte WhatsApp Business existant, avec votre numéro.</p>
+      </details>
+      <details>
+        <summary>Mon compte Instagram risque-t-il d'être bloqué ?</summary>
+        <p>Talky n'utilise que les API officielles de Meta, prévues pour ce travail. Ce sont les outils qui imitent un téléphone ou un navigateur qui font prendre ce risque.</p>
+      </details>
+      <details>
+        <summary>Pourquoi ne puis-je plus répondre à certains messages Instagram ou Messenger ?</summary>
+        <p>Meta laisse 24 heures pour répondre après le dernier message du client. Talky affiche le temps qui reste, pour ne pas laisser passer la fenêtre.</p>
+      </details>
+      <details>
+        <summary>Quelles boîtes e-mail fonctionnent ?</summary>
+        <p>Toute boîte professionnelle : Gmail, Outlook, Hostinger, OVH et les autres. Les réponses partent dans le même fil que le message reçu.</p>
+      </details>
+      <details>
+        <summary>Que se passe-t-il après les 7 jours d'essai ?</summary>
+        <p>Talky vous demande de choisir une formule. Sans abonnement, vos messages ne sont plus accessibles dans Talky, mais vos comptes WhatsApp, Instagram et e-mail continuent de fonctionner normalement.</p>
+      </details>
+      <details>
+        <summary>Mon équipe peut-elle l'utiliser ?</summary>
+        <p>Oui. Invitez vos collègues par un lien depuis les réglages. Chacun a son accès, et vous pouvez retirer quelqu'un à tout moment.</p>
+      </details>
+    </section>
+
+    <section class="wrap end">
+      <h2>Vos messages vous attendent.</h2>
+      <a class="btn" href="https://app.talky.solutions/signup">Essayer 7 jours gratuitement</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span class="wordmark wordmark-small"><svg aria-hidden="true"><use href="#mark"/></svg>talky</span>
+      <nav aria-label="Informations légales">
+        <a href="https://app.talky.solutions/privacy">Confidentialité</a>
+        <a href="https://app.talky.solutions/terms">Conditions</a>
+        <a href="https://app.talky.solutions/data-deletion">Suppression des données</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="motion.js" defer></script>
+</body>
+</html>
